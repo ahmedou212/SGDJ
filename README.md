@@ -373,10 +373,3 @@ La présentation publique du projet est soumise au respect des exigences de conf
 [![Email](https://img.shields.io/badge/Gmail-Contact_me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ousguineahmed@gmail.com)
 
 </div>
-
-
-
-[![GitHub](https://img.shields.io/badge/GitHub-ahmedou212-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ahmedou212)
-[![Email](https://img.shields.io/badge/Gmail-Contact_me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ousguineahmed@gmail.com)
-
-</div>
