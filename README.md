@@ -55,8 +55,8 @@
 
 <div align="center">
 
-<img src="images/login.png" width="49%" alt="Authentification">
-<img src="images/dashboard.png" width="49%" alt="Tableau de bord">
+<img src="login.png" width="49%" alt="Authentification">
+<img src="dashboard.png" width="49%" alt="Tableau de bord">
 
 <br>
 
@@ -64,8 +64,8 @@
 
 <br><br>
 
-<img src="images/dossiers.png" width="49%" alt="Dossiers judiciaires">
-<img src="images/utilisateurs.png" width="49%" alt="Utilisateurs">
+<img src="dossiers.png" width="49%" alt="Dossiers judiciaires">
+<img src="utilisateurs.png" width="49%" alt="Utilisateurs">
 
 <br>
 
@@ -122,7 +122,7 @@ flowchart LR
 
 <div align="center">
 
-<img src="images/verrouillage.png" width="60%" alt="Protection des comptes">
+<img src="verrouillage.png" width="60%" alt="Protection des comptes">
 
 <br>
 
@@ -165,8 +165,8 @@ flowchart LR
 
 <div align="center">
 
-<img src="images/sqlmap.png" width="49%" alt="Analyse SQLMap">
-<img src="images/owasp-zap.png" width="49%" alt="Analyse OWASP ZAP">
+<img src="sqlmap.png" width="49%" alt="Analyse SQLMap">
+<img src="owasp-zap.png" width="49%" alt="Analyse OWASP ZAP">
 
 <br>
 
