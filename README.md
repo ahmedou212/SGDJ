@@ -1,5 +1,4 @@
 
-
 <div align="center">
 
 # ⚖️ SGDJ
@@ -209,13 +208,17 @@ flowchart LR
 
 ---
 
+## 📬 Contact
+
 <div align="center">
 
 ### Ahmed Ousguine
 
 **Étudiant ingénieur en informatique et Réseaux — EMSI**
 
+📧 **Email :** [ousguineahmed@gmail.com](mailto:ousguineahmed@gmail.com)
+
 [![GitHub](https://img.shields.io/badge/GitHub-ahmedou212-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ahmedou212)
-[![Email](https://img.shields.io/badge/Email-Contact_me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ousguineahmed@gmail.com)
+[![Email](https://img.shields.io/badge/Gmail-Contact_me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ousguineahmed@gmail.com)
 
 </div>
